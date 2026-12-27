@@ -23,9 +23,6 @@ This project focuses on analyzing astrology matchmaking data using Microsoft Pow
 - Interactive Dashboard Development
 - Data Analysis and Visualization
 
-## Dashboard Preview
-![Astrology Dashboard](dashboard.png)
-
 ## Project Files
 - Power BI Dashboard (.pbix)
 - Dashboard Screenshot (.png)
